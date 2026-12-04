@@ -18,7 +18,7 @@ import (
 )
 
 const (
-	searchAPI         = "https://c.y.qq.com/soso/fcgi-bin/search_for_qq_cp"
+	searchAPI         = "https://shc.y.qq.com/soso/fcgi-bin/search_for_qq_cp"
 	searchPlaylistAPI = "https://c.y.qq.com/soso/fcgi-bin/client_music_search_songlist"
 	detailAPI         = "https://c.y.qq.com/v8/fcg-bin/fcg_play_single_song.fcg"
 
